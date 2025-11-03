@@ -1,1 +1,6 @@
 Hello from LearnLinuxTV
+<<<<<<< HEAD
+=======
+second line
+third line
+>>>>>>> parent of 7bf1c36 (Revert "third change")
